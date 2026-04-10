@@ -1,5 +1,7 @@
 # 🚀 Memora AI
 
+> ⚡ Currently in active development — continuously improving features and performance.
+
 ## 🧠 Overview
 
 Memora AI is an AI-powered knowledge platform that converts long-form content into concise, structured summaries and organizes them into a persistent, searchable feed. It also supports audio playback, enabling users to consume information efficiently on the go.
